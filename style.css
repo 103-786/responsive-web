@@ -1,0 +1,138 @@
+*{
+    font-family: "Inter", sans-serif;
+}
+header{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.logo img{
+    width: 150px;
+    height: auto;
+    overflow: hidden;
+    object-fit: cover;
+}
+.banner h1{
+    font-size: 50px;
+    font-weight: 700;
+}
+.banner h1 span{
+    color: #2699FB;
+}
+.banner p{
+    font-size: 22px;
+    font-weight: 500;
+}
+.banner ul{
+
+    
+    list-style:none;
+    font-size: 22px;
+}
+.banner ul li i{
+    color: #2699FB;
+}
+.banner-btn button{
+    width: 50%;
+    border-radius: 5px;
+    padding: 10px 20px;
+    border: none;
+    
+}
+.banner-btn button:first-child{
+    background: linear-gradient(to right, #0ACEFE , #2699FB);
+    color: #fff;
+    
+}
+.bannerform{
+    padding: 40px;
+    border-radius: 10px;
+}
+.bannerform h3{
+    font-size: 18px;
+    font-weight: 700;
+}
+.bannerform button{
+    background: linear-gradient(to right, #0ACEFE , #2699FB);
+    color: #fff;
+    border: none;
+    width: 100%;
+    
+}
+.info h2{
+    font-size: 30px;
+    font-weight: 700;
+    color: #2699FB;
+}
+.feature h2 {
+    font-size: 32px;
+    font-weight: 700;
+
+}
+.feature-card i{
+    font-size: 60px;
+    color: #905a7f;
+    margin-right: 10px;
+}
+.feature-content h3{
+    font-size: 22px;
+    font-weight: 700;
+}
+.fbtn{
+    
+    border-radius: 5px;
+    padding: 10px 20px;
+    border: none;
+    background: linear-gradient(to right, #0ACEFE , #2699FB);
+    color: #fff;
+}
+.question{
+    background: rgb(240, 237, 237)
+}
+.tabcontent ul{
+    list-style: none;
+
+}
+.mytab .nav-pills .nav-link.active, .nav-pills .show>.nav-link {
+background : rgb(246, 248, 248);
+color: black;
+border-radius: 0px;
+border-bottom: 2px solid blue;
+}
+.mytab button{
+    color: #75abdb;
+}
+.content-marketing{
+    height: 100%;
+}
+.content-marketing i{
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+.content-marketing h3{
+    font-size: 22px;
+    font-weight: 700;
+}
+.curri{
+    text-align: center;
+    border-radius: 5px;
+    padding: 10px 20px;
+    border: none;
+    background: linear-gradient(to right, #0ACEFE , #2699FB);
+    color: #fff;
+}
+.ready{
+    background: linear-gradient(to right , #0ACEFE , #2699FB);
+    color: #fff;
+}
+.ready button{
+    text-align: center;
+    border-radius: 5px;
+    padding: 10px 20px;
+    border: none;  
+}
+footer{
+   align-items: center;
+   padding: 10px;
+   background:linear-gradient(#0ACEFE , #2699FB);
+}
